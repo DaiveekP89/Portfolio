@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <rect width="600" height="750" fill="#24251f"/>
+  <circle cx="300" cy="260" r="105" fill="#41433a"/>
+  <path d="M95 690c18-155 92-235 205-235s187 80 205 235" fill="#41433a"/>
+  <path d="M0 0h600v750H0z" fill="none" stroke="#c8f169" stroke-opacity=".2" stroke-width="2"/>
+  <text x="300" y="720" text-anchor="middle" fill="#c8f169" font-family="monospace" font-size="16" letter-spacing="4">ADD YOUR PHOTO</text>
+</svg>
